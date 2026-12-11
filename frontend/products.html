@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop products - NOVA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="inner-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">N</span>
+        <span>nova</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a class="active" href="products.html">Shop</a>
+        <a href="index.html#story">About us</a>
+        <a href="index.html#standard">Our standard</a>
+        <a href="manage.html">Manage</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-button theme-toggle"
+          type="button"
+          aria-label="Toggle dark mode"
+        >
+          <span class="theme-icon">☾</span>
+        </button>
+        <a class="text-link cart-link" href="cart.html">
+          Cart <span class="cart-count">0</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation">
+        ☰
+      </button>
+    </header>
+
+    <main class="listing-page">
+      <section class="listing-intro">
+        <p class="eyebrow">THE NOVA COLLECTION</p>
+        <h1>
+          Find a product<br />
+          <em>that fits your life.</em>
+        </h1>
+        <p>
+          Thoughtful tech, fashion, home pieces, and accessories in one small
+          collection.
+        </p>
+      </section>
+
+      <div class="results-head">
+        <p id="product-count" aria-live="polite">Loading products...</p>
+        <div class="product-filters"><label>Search <input id="product-search" type="search" placeholder="Find a product" /></label><label>Category <select id="category-filter"><option value="">All categories</option></select></label></div>
+      </div>
+
+      <section class="product-grid" id="product-grid"></section>
+    </main>
+
+    <footer class="simple-footer">
+      <p> 2026 NOVA</p>
+      <a href="index.html">Back to home ↗</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "nova-phase-2-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express and MongoDB API for NOVA",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.13.4"
+  }
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product details - NOVA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="inner-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">N</span>
+        <span>nova</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a class="active" href="products.html">Shop</a>
+        <a href="index.html#story">About us</a>
+        <a href="index.html#standard">Our standard</a>
+        <a href="manage.html">Manage</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-button theme-toggle"
+          type="button"
+          aria-label="Toggle dark mode"
+        >
+          <span class="theme-icon">☾</span>
+        </button>
+        <a class="text-link cart-link" href="cart.html">
+          Cart <span class="cart-count">0</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation">
+        ☰
+      </button>
+    </header>
+
+    <main class="detail-page" id="product-detail">
+      <a class="back-link" href="products.html">← Back to all products</a>
+
+      <div class="detail-layout product-detail-layout">
+        <div class="product-detail-image">
+          <img id="detail-image" src="" alt="" />
+        </div>
+
+        <div class="product-detail-info">
+          <p class="eyebrow" id="detail-category">PRODUCT</p>
+          <h1 id="detail-name">Product name</h1>
+          <p class="detail-rating"><span aria-hidden="true">★</span> <span id="detail-rating">Loading reviews...</span></p>
+          <p class="large-copy" id="detail-description">Product description.</p>
+
+          <div class="detail-divider"></div>
+
+          <div class="detail-facts">
+            <p>
+              <strong>Designed for</strong
+              ><span id="detail-designed">Everyday use</span>
+            </p>
+            <p>
+              <strong>Materials</strong
+              ><span id="detail-material">Quality materials</span>
+            </p>
+            <p><strong>Delivery</strong><span>Available at checkout</span></p>
+          </div>
+
+          <div class="purchase-box">
+            <div>
+              <strong id="detail-price">$0</strong>
+              <span>one-time purchase</span>
+            </div>
+
+            <div class="quantity-control">
+              <button
+                id="quantity-minus"
+                type="button"
+                aria-label="Decrease quantity"
+              >
+                −
+              </button>
+              <span id="quantity">1</span>
+              <button
+                id="quantity-plus"
+                type="button"
+                aria-label="Increase quantity"
+              >
+                ＋
+              </button>
+            </div>
+
+            <button
+              class="button button-primary button-full"
+              id="add-detail"
+              type="button"
+            >
+              Add to cart <span>↗</span>
+            </button>
+          </div>
+
+          <a class="arrow-link" href="cart.html">Go to cart <span>↗</span></a>
+        </div>
+      </div>
+      <section class="product-reviews" aria-labelledby="reviews-title">
+        <div class="product-reviews-heading"><p class="eyebrow">NOVA COMMUNITY</p><h2 id="reviews-title">Reviews for this product</h2></div>
+        <div id="product-reviews" class="community-review-list" aria-live="polite"><p class="muted">Loading reviews...</p></div>
+        <form id="review-form" class="review-form">
+          <h3>Share your experience</h3>
+          <label>Your name<input name="reviewerName" maxlength="70" autocomplete="name" required /></label>
+          <label>Email (optional)<input name="email" type="email" maxlength="160" autocomplete="email" /></label>
+          <label>Rating<select name="rating" required><option value="5">5 - Excellent</option><option value="4">4 - Good</option><option value="3">3 - It was okay</option><option value="2">2 - Could be better</option><option value="1">1 - Not for me</option></select></label>
+          <label>Your review<textarea name="comment" minlength="8" maxlength="1000" rows="4" required></textarea></label>
+          <button class="button button-primary" type="submit">Post review</button>
+          <p class="form-note">Reviews are saved in the NOVA database.</p>
+        </form>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <footer class="simple-footer">
+      <p>© 2026 NOVA</p>
+      <a href="products.html">Browse more products ↗</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

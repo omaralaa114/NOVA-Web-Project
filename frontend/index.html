@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOVA | Thoughtful Everyday Goods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="landing-page p1-landing">
+    <div class="site-frame p1-frame">
+      <section class="p1-hero" id="home" aria-labelledby="hero-title">
+        <header class="landing-header p1-header">
+          <a class="p1-logo" href="index.html" aria-label="NOVA home">NOVA</a>
+          <nav class="main-nav p1-nav" aria-label="Main navigation">
+            <a href="#home">Home</a><a class="p1-mobile-shop" href="products.html">Shop</a><a href="#services">Services</a><a href="#story">About us</a><a href="#contact">Contact us</a><a href="#areas">Discover</a>
+          </nav>
+          <div class="header-actions p1-header-actions">
+            <button class="icon-button theme-toggle" type="button" aria-label="Toggle dark mode"><span class="theme-icon">◐</span></button>
+            <a class="button button-small button-light" href="products.html">Shop now</a>
+            <a class="text-link cart-link" href="cart.html" aria-label="Shopping cart">Cart <span class="cart-count">0</span></a>
+          </div>
+          <button class="menu-toggle p1-menu" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        </header>
+        <div class="p1-hero-shade"></div>
+        <div class="p1-hero-copy">
+          <h1 id="hero-title">Find Your Everyday Essentials, Chosen With Care</h1>
+          <p>Discover thoughtfully chosen essentials for work, home, and everything in between.</p>
+        </div>
+        <a class="p1-scroll" href="#story" aria-label="Scroll to our story">⌄</a>
+      </section>
+
+      <main>
+        <section class="p1-story" id="story">
+          <div class="p1-years"><strong id="product-total">--</strong><span>carefully<br />chosen finds</span></div>
+          <div class="p1-story-title"><p class="eyebrow">About Us</p><h2>Who We Are: Crafting<br />Everyday Essentials,<br />One Thoughtful Choice At A Time</h2></div>
+          <p class="p1-story-copy">At our core, we believe everyday life deserves products that feel considered. With a passion for quality and useful design, we carefully curate a selection of goods that fit real routines, from practical essentials to meaningful little upgrades. Our commitment is to make good choices easy at every step of your day.</p>
+        </section>
+
+        <section class="p1-categories" id="featured-products" aria-label="Featured products" aria-live="polite">
+          <p class="api-message">Loading featured products…</p>
+        </section>
+
+        <section class="p1-services" id="services">
+          <div class="p1-services-heading"><p class="eyebrow">Our Services</p><h2>Experience Comfort,<br />Convenience, And Care</h2></div>
+          <div class="p1-service-grid">
+            <article><span class="p1-line-icon">◇</span><h3>Fast Delivery</h3><p>Get your chosen essentials delivered right to your door.</p></article>
+            <article><span class="p1-line-icon">▧</span><h3>Secure Checkout</h3><p>A clear, simple checkout that keeps your order details private.</p></article>
+            <article><span class="p1-line-icon">✧</span><h3>Quality Picks</h3><p>Thoughtfully selected products made for everyday use.</p></article>
+            <article><span class="p1-line-icon">▱</span><h3>Easy Returns</h3><p>Simple return information to help you shop with confidence.</p></article>
+            <article><span class="p1-line-icon">♙</span><h3>Helpful Support</h3><p>Our team is here to help when you need a hand.</p></article>
+            <article><span class="p1-line-icon">✧</span><h3>Gift Ready</h3><p>Find useful gifts and little upgrades for someone special.</p></article>
+            <article><span class="p1-line-icon">◷</span><h3>Reliable Service</h3><p>Order updates and useful information throughout your purchase.</p></article>
+            <article><span class="p1-line-icon">▤</span><h3>Easy Browsing</h3><p>Explore a focused collection without endless scrolling.</p></article>
+            <article><span class="p1-line-icon">⌂</span><h3>Everyday Finds</h3><p>Practical goods chosen to fit your home and routine.</p></article>
+            <article><span class="p1-line-icon">▧</span><h3>Clear Product Info</h3><p>Know what you are choosing with useful product details.</p></article>
+            <article><span class="p1-line-icon">♧</span><h3>Considered Design</h3><p>Good materials and useful design in every category.</p></article>
+          </div>
+        </section>
+
+        <section class="p1-quality" id="standard">
+          <div class="p1-quality-image"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85" alt="Thoughtfully styled home interior" /></div>
+          <div class="p1-quality-copy"><p class="eyebrow">Why Choose Us</p><h2>Unmatched Quality, Trust, And Service</h2>
+            <div class="p1-faq">
+              <details><summary>What kind of products do you offer?<span aria-hidden="true"></span></summary><p>We curate useful products across tech, fashion, home, and accessories.</p></details>
+              <details><summary>How long does delivery take?<span aria-hidden="true"></span></summary><p>Delivery details are shared with your order so you know what to expect.</p></details>
+              <details><summary>Can I return an item?<span aria-hidden="true"></span></summary><p>Yes. Review the return information and contact our team for help.</p></details>
+              <details open><summary>How can I shop the collection?<span aria-hidden="true"></span></summary><p>Browse the collection, open any product for details, and add your picks to the cart.</p></details>
+            </div>
+          </div>
+        </section>
+
+        <section class="p1-testimonials" aria-labelledby="testimonials-title">
+          <div class="p1-section-head"><div><p class="eyebrow">Testimonials</p><h2 id="testimonials-title">What Our Customers Say</h2></div><div class="p1-slider-arrows"><button type="button" data-testimonial-prev aria-label="Previous testimonials">&#8249;</button><button type="button" data-testimonial-next aria-label="Next testimonials">&#8250;</button></div></div>
+          <div class="p1-review-grid" aria-live="polite"><p class="muted">Loading community reviews…</p></div>
+          <div class="p1-dots" aria-label="Community review pages"></div>
+        </section>
+
+        <section class="p1-areas" id="areas">
+          <p class="eyebrow">The NOVA Edit</p><h2>Everyday essentials, thoughtfully chosen</h2><p class="p1-areas-intro">Explore useful finds for home, work, and everyday life. From reliable essentials to considered upgrades, each pick is chosen to make daily routines a little easier.</p>
+          <div class="p1-area-showcase"><img class="p1-side-image left" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=85" alt="Audio accessories" /><div class="p1-area-label"><h3>Everyday<br />Essentials</h3><span></span><p>Find Your Next Favorite</p></div><img class="p1-main-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Curated workspace essentials" /><img class="p1-side-image right" src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=500&q=85" alt="Home lighting" /></div>
+        </section>
+
+        <section class="p1-contact" id="contact"><p>Discover your next favorite effortlessly—browse our curated collection<br />and enjoy thoughtful quality and convenience.</p><a href="products.html">Explore the collection</a></section>
+      </main>
+
+      <footer class="p1-footer">
+        <a class="p1-footer-logo" href="index.html">NOVA</a>
+        <ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#story">About Us</a></li></ul>
+        <ul><li><a href="#contact">Contact Us</a></li><li><a href="#areas">Discover</a></li><li><a href="login.html">Account access</a></li><li><a href="manage.html">Manage products</a></li></ul>
+        <div class="p1-contact-info"><b>Contact Info</b><a href="tel:+201018048319">Phone: 01018048319</a><span>Email: hello@nova.example</span></div>
+        <div class="p1-email-list"><span>Instagram: @nova.everyday (proposed)</span><span>Facebook: NOVA Everyday Goods (proposed)</span><span>TikTok: @nova.goods (proposed)</span></div>
+      </footer>
+      <div class="p1-copyright"><span>© 2026 NOVA. Front-end e-commerce project.</span><div><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="Instagram">◎</a><a href="#contact" aria-label="Facebook">f</a></div></div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

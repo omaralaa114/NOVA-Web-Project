@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your cart - NOVA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="inner-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">N</span>
+        <span>nova</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="index.html#story">About us</a>
+        <a href="index.html#standard">Our standard</a>
+        <a href="manage.html">Manage</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-button theme-toggle"
+          type="button"
+          aria-label="Toggle dark mode"
+        >
+          <span class="theme-icon">☾</span>
+        </button>
+        <a class="text-link cart-link active" href="cart.html">
+          Cart <span class="cart-count">0</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation">
+        ☰
+      </button>
+    </header>
+
+    <main class="cart-page">
+      <section class="listing-intro cart-intro">
+        <p class="eyebrow">YOUR NOVA CART</p>
+        <h1>
+          Ready when<br />
+          <em>you are.</em>
+        </h1>
+        <p>Review your products and see your total before the demo checkout.</p>
+      </section>
+
+      <div class="cart-layout">
+        <section>
+          <div class="cart-header">
+            <h2>Your products</h2>
+            <a href="products.html">Continue shopping ↗</a>
+          </div>
+
+          <div id="cart-items"></div>
+
+          <div class="empty-cart" id="empty-cart" hidden>
+            <p>Your cart is empty.</p>
+            <a class="button button-primary" href="products.html"
+              >Browse products <span>↗</span></a
+            >
+          </div>
+        </section>
+
+        <aside class="summary-card">
+          <h2>Order summary</h2>
+
+          <div class="summary-lines">
+            <p><span>Subtotal</span><span id="cart-subtotal">$0</span></p>
+            <p><span>Delivery</span><span id="cart-delivery">$0</span></p>
+            <p><span>Discount</span><span id="cart-discount">$0</span></p>
+            <strong><span>Total</span><span id="cart-total">$0</span></strong>
+          </div>
+
+          <button
+            class="button button-primary button-full"
+            id="checkout-button"
+            type="button"
+          >
+            Continue to checkout <span>↗</span>
+          </button>
+          <p class="no-charge">Demo only - no payment is collected.</p>
+        </aside>
+      </div>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <footer class="simple-footer">
+      <p>© 2026 NOVA</p>
+      <a href="index.html">Back to home ↗</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f8f5" />
+    <title>Manage products - NOVA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="inner-header">
+      <a class="brand" href="index.html"><span class="brand-mark">N</span><span>nova</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="products.html">Shop</a><a href="cart.html">Cart</a><a class="active" href="manage.html">Manage</a>
+      </nav>
+      <div class="header-actions"><button class="icon-button theme-toggle" type="button" aria-label="Toggle dark mode"><span class="theme-icon">◐</span></button><a class="text-link cart-link" href="cart.html">Cart <span class="cart-count">0</span></a></div>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </header>
+
+    <main class="manage-page">
+      <div class="manage-intro"><p class="eyebrow">NOVA CATALOGUE</p><h1>Manage products</h1><p>Add, update, or remove products stored in MongoDB. Changes appear on the shop and landing page.</p></div>
+      <section class="manage-editor" aria-labelledby="form-title">
+        <p class="eyebrow">CATALOGUE EDITOR</p><h2 id="form-title">Add a product</h2>
+        <form id="manage-product-form" class="product-editor-form">
+          <input id="editing-id" type="hidden" />
+          <label>Product name<input name="name" maxlength="100" required /></label>
+          <label>Category<input name="category" maxlength="50" placeholder="Tech, Home, Fashion..." required /></label>
+          <label>Price (USD)<input name="price" type="number" min="0" step="0.01" required /></label>
+          <label>Image URL<input name="image" type="url" maxlength="500" placeholder="https://..." required /></label>
+          <label class="field-wide">Description<textarea name="description" maxlength="1200" rows="3" required></textarea></label>
+          <label>Designed for<input name="designedFor" maxlength="120" required /></label>
+          <label>Material<input name="material" maxlength="120" required /></label>
+          <label>Badge (optional)<input name="badge" maxlength="40" placeholder="New, Popular..." /></label>
+          <label class="featured-field"><input name="featured" type="checkbox" /> Show in featured products</label>
+          <div class="form-actions"><button class="button button-primary" type="submit">Save product</button><button class="button button-outline" id="cancel-edit" type="button" hidden>Cancel edit</button></div>
+        </form>
+      </section>
+      <section class="manage-catalogue" aria-labelledby="catalogue-title"><div class="manage-list-heading"><div><p class="eyebrow">DATABASE RECORDS</p><h2 id="catalogue-title">Current products</h2></div><p id="product-count" aria-live="polite"></p></div><div id="manage-products" class="manage-product-list" aria-live="polite"><p class="muted">Loading products...</p></div></section>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+    <footer class="simple-footer"><p>NOVA · Product management demo</p><a href="index.html">Back to home</a></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
