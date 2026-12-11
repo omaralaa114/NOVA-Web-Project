@@ -75,11 +75,4 @@ The management page and review form are classroom demo features without authenti
 The landing page uses the phone number provided by the project owner: `01018048319`. The email `hello@nova.example` uses the reserved `.example` domain and is a placeholder. Suggested social names are `@nova.everyday` (Instagram), `NOVA Everyday Goods` (Facebook), and `@nova.goods` (TikTok). These are proposed display names only; the accounts have not been created or verified. Add working profile links after the team creates and confirms the accounts.
 
 
-## GitHub submission checklist
 
-- Upload the whole project folder, including `backend/` and `frontend/`, to a public GitHub repository.
-- Confirm `.env`, `node_modules/`, and database credentials are not committed.
-- Open the repository in a private browser window to confirm it is publicly accessible.
-- Add light and dark landing-page screenshots above.
-- Confirm the department and ensure every member is ready to explain their assigned code area.
-- Submit the repository through the course form before its stated deadline.
