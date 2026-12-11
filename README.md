@@ -72,7 +72,7 @@ The management page and review form are classroom demo features without authenti
 
 ## Contact and social details
 
-The landing page uses the phone number provided by the project owner: `01018048319`. The email `hello@nova.example` uses the reserved `.example` domain and is a placeholder. Suggested social names are `@nova.everyday` (Instagram), `NOVA Everyday Goods` (Facebook), and `@nova.goods` (TikTok). These are proposed display names only; the accounts have not been created or verified. Add working profile links after the team creates and confirms the accounts.
+The landing page uses the phone number provided by the project owner: `01018048319`. The email `hello@nova.example` uses the reserved `.example` domain and is a placeholder. Suggested social names are `@nova.everyday` (Instagram), `NOVA Everyday Goods` (Facebook), and `@nova.goods` (TikTok). These are proposed display names only; the accounts have not been created or verified.
 
 
 
