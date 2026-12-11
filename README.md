@@ -6,7 +6,7 @@ NOVA is a small online catalogue for useful products across tech, fashion, home,
 
 | Full name | Student ID | Main contribution | Department |
 
-| Omar AlaaEldin Ahmed | 2403244510 | Cart flow and demo checkout behavior in the frontend. | AI |
+| Omar Alaaeldin Ahmed | 2403244510 | Cart flow and demo checkout behavior in the frontend. | AI |
 | Ahmed Youssef Ahmed | 2402241785 | Landing-page layout and light/dark theme toggle. | BA | 
 | Abdullah Mohamed Zohny | 23011339 | Express API routes and request validation. | AI |
 | Ahmed Hesham Ali | 2403242837 | MongoDB models, seed data, and persistent product/review records. | AI |
