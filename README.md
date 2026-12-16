@@ -68,11 +68,19 @@ Product records include name, category, price, image, description, intended use,
 - `frontend/manage.html`: add, edit, and delete product records.
 - `frontend/login.html`: project-scope notice explaining that registration, sign-in, and password recovery are not included; it collects no credentials.
 
-The management page and review form are classroom demo features without authentication. Do not expose this demo server publicly as a production store.
+## Screenshots
+
+The `screenshots/` folder contains eight landing-page screenshots in light mode and eight in dark mode.
+
+- [View all screenshots](screenshots/)
+- [Landing page — light mode](screenshots/landing-light.png)
+- [Landing page — dark mode](screenshots/landing-dark.png)
 
 ## Contact and social details
 
 The landing page uses the phone number provided by the project owner: `01018048319`. The email `hello@nova.example` uses the reserved `.example` domain and is a placeholder. Suggested social names are `@nova.everyday` (Instagram), `NOVA Everyday Goods` (Facebook), and `@nova.goods` (TikTok). These are proposed display names only; the accounts have not been created or verified.
+
+
 
 
 
